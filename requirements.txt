@@ -1,0 +1,23 @@
+# ---- Core: LangChain v1 (create_agent lives in `langchain.agents`) ----
+langchain>=1.0.0
+langchain-core>=1.0.0
+langgraph>=1.0.0          # create_agent runs on LangGraph; also handy for the shared-state pipeline
+
+# ---- LLM provider: Groq (replaces langchain-openai) ----
+langchain-groq>=1.0.0
+
+# ---- Search tool: official Tavily integration (replaces langchain-community's TavilySearchResults) ----
+langchain-tavily>=0.2.0
+
+# ---- Web scraping (Reader Agent) ----
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+trafilatura>=1.12.0       # clean main-text extraction; makes readability-lxml unnecessary
+
+# ---- UI ----
+streamlit>=1.40.0
+
+# ---- Utilities ----
+python-dotenv>=1.0.0
+rich>=13.7.0
